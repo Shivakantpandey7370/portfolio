@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Software Developer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #a8edea, #fed6e3);
+      color: #222;
+    }
+    header {
+      background: linear-gradient(90deg, #667eea, #764ba2);
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+    header img {
+      border-radius: 50%;
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border: 3px solid #fff;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+    h1 {
+      text-align: center;
+      margin: 40px 0 10px;
+      color: #333;
+    }
+    h1 pre {
+      font-size: 18px;
+      color: #555;
+      margin: 0;
+    }
+    .projects {
+      background: #91a17e;
+      padding: 40px 20px;
+    }
+    .projects h2 {
+      text-align: center;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .project {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    .project:hover {
+      transform: translateY(-5px);
+    }
+    .project h3 {
+      margin: 10px 0;
+      color: #1f3d28;
+    }
+    .project p {
+      font-size: 14px;
+      color: #555;
+    }
+    .project a {
+      display: inline-block;
+      margin: 10px 5px;
+      padding: 8px 14px;
+      background: #1f3d28;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: background 0.3s;
+    }
+    .project a:hover {
+      background: #444;
+    }
+    .timeline {
+      background: linear-gradient(90deg, #434343, #000000);
+      padding: 40px 20px;
+      color: #fff;
+    }
+    .timeline h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .edu {
+      max-width: 700px;
+      margin: auto;
+      border-left: 2px solid #fff;
+      padding-left: 20px;
+    }
+    .edu-item {
+      margin-bottom: 20px;
+    }
+    .edu-item h3 {
+      margin: 0;
+      color: #ffd700;
+    }
+    .contact {
+      padding: 40px 20px;
+      background: #d9d9cc;
+    }
+    .contact h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .contact form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .contact input, .contact textarea {
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #aaa;
+      font-size: 14px;
+    }
+    .contact button {
+      padding: 12px;
+      background: #1f3d28;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .contact button:hover {
+      background: #333;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      background: linear-gradient(90deg, #764ba2, #667eea);
+      color: #fff;
+    }
+    .socials {
+      margin: 15px 0;
+    }
+    .socials a {
+      margin: 0 10px;
+      font-size: 16px;
+      text-decoration: none;
+      color: #ffd700;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .socials a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://i.ibb.co/RfgSzXf/photo.jpg" alt="Profile Photo">
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact Me</a>
+       
+
+    
+  </nav>
+</header> 
+
+<h1>SHIVA KANT PANDEY 
+<pre>Software Developer</pre></h1>
+
+<section class="projects" id="projects">
+  <h2>Projects</h2>
+  <div class="project-grid">
+    <div class="project">
+      <h3>Calculator</h3>
+      <p>A simple and modern calculator application.</p>
+      <a href="#">GitHub</a>
+      <a href="#">Demo</a>
+    </div>
+    <div class="project">
+      <h3>Weather Prediction</h3>
+      <p>Weather forecasting app with live API integration.</p>
+      <a href="#">GitHub</a>
+      <a href="#">Demo</a>
+    </div>
+    <div class="project">
+      <h3>Spam Detector</h3>
+      <p>Email/SMS spam detection system using ML models.</p>
+      <a href="#">GitHub</a>
+      <a href="#">Demo</a>
+    </div>
+    <div class="project">
+      <h3>Movies Recommendation System</h3>
+      <p>Recommends movies based on user preferences.</p>
+      <a href="#">GitHub</a>
+      <a href="#">Demo</a>
+    </div>
+    <div class="project">
+      <h3>Student Management</h3>
+      <p>Manages student records, attendance, and grades.</p>
+      <a href="#">GitHub</a>
+      <a href="#">Demo</a>
+    </div>
+  </div>
+</section>
+
+<section class="timeline" id="education">
+  <h2>Education</h2>
+  <div class="edu">
+    <div class="edu-item">
+      <h3>B.Tech in CS</h3>
+      <p>Technocrats of Technology (2022 - 2026)</p>
+    </div>
+    <div class="edu-item">
+      <h3>Higher Secondary Education</h3>
+      <p>S.P. Jain College Sasaram</p>
+    </div>
+    <div class="edu-item">
+      <h3>Secondary Education</h3>
+      <p>High School Kargahar</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Collaborate with Me</h2>
+  <form>
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea rows="5" placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <div class="socials">
+
+        <a href="https://www.linkedin.com/in/shiva-kant-pandey-856747236/" target="_blank">LinkedIn</a>
+
+    <a href="https://github.com/Shivakantpandey7370" target="_blank">GitHub</a>
+    <a href="https://leetcode.com/u/Shiva7370/" target="_blank">LeetCode</a>
+
+    
+  </div>
+  <p>© 2025 Shiva Kant Pandey. Designed with ❤️ by Shiva</p>
+</footer>
+
+</body>
+</html>
